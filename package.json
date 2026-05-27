@@ -1,0 +1,16 @@
+{
+  "name": "code-snips",
+  "private": true,
+  "description": "Review-only Node.js backend interview snippets",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:06": "vitest run snippets/06-ai-prompting"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

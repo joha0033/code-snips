@@ -1,0 +1,14 @@
+services:
+  api:
+    build:
+      context: .
+      args:
+        API_KEY: sk_live_fake_key
+    image: billing-api:latest
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgres://admin:secret@db:5432/billing
+      PAYMENT_API_KEY: sk_live_fake_key
+    volumes:
+      - .:/app
